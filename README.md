@@ -11,3 +11,6 @@ For the Block 1 Project, I created an instructional video on how to create a sta
 ### Block 2 Application Materials
 For the Block 2 Project, I created application materials for a Software Engineering Intern position at Etsy. The contents of the Block 2 repository are the Esty job posting on LinkedIn, a cover letter, my original and edited resume, and an elevator pitch.
 
+### Block 3 Research Proposal
+For the Block 3 Project, my team and I created a research proposal for Google Sites for expanding research outreach at Texas A&M. The contents of the Block 3 repository are the content on the Home Page, Proposal Page, and Team Page. The Google Site is unavailable.
+
