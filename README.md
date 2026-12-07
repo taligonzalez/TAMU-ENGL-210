@@ -5,4 +5,9 @@
 Individual and team assignments for ENGL 210
 
 ## Repository Contents
+### Block 1 Instruction Set
+For the Block 1 Project, I created an instructional video on how to create a stamp in Procreate. The contents of the Block 1 repository are the script draft, the final script, and feedback reports for 2 classmates. The instructional video is unavailable.
+
+### Block 2 Application Materials
+For the Block 2 Project, I created application materials for a Software Engineering Intern position at Etsy. The contents of the Block 2 repository are the Esty job posting on LinkedIn, a cover letter, my original and edited resume, and an elevator pitch.
 
